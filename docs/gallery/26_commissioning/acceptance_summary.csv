@@ -1,0 +1,10 @@
+indicator,percent
+PPI,97.39488344326698
+EPI_available,97.62886565225438
+EPI_all_valid_daylight,94.03984636786713
+PR,85.2677572813326
+PR_temperature_corrected,86.51034960733581
+energy_availability,97.64888989940378
+PPI_lower,93.60992980346757
+PPI_upper,101.17983708306639
+expanded_uncertainty,3.7849536397994163
